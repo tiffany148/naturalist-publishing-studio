@@ -1,1 +1,4 @@
-export const config = {url:'',key:''}; // Supabase project URL and publishable (or anon) key ONLY. Never service-role key.
+export const config = {
+  url: 'https://nvdcqfqxkoqgimevfdsv.supabase.co',
+  key: 'sb_publishable_nDWDQlOtsFr8Z-DIzyUqEw_WlBSW2Ed'
+};
